@@ -16,6 +16,7 @@ New events that I plan to add:
 * onOpen
 * onClose
 * onFilter
+* destroy
 
 ## Framework
 JS Frameworks I plan to make compatible: 
