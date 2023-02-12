@@ -3,16 +3,18 @@
 Welcome to the at-menu roadmap!
 
 ## General
+General improvements
 * Remove jQuery Dependancy
 * Multiple At Menu's on 1 page
 * Compatibility with inputs and contenteditable regions
 * Themes
 
 ## Options
+Options that I plan to add:
 * Position of the menu (left, right, top left, bottom left, top right, bottom right)
 
 ## Events
-New events that I plan to add: 
+Events that I plan to add: 
 * destroy
 
 ## Framework
