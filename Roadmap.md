@@ -12,7 +12,7 @@ New events that I plan to add:
 * onFilter
 
 ## Framework
-Frameworks I plan to make compatible: 
+JS Frameworks I plan to make compatible: 
 * Svelte
 * React
 * Vue
