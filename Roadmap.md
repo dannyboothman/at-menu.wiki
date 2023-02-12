@@ -4,7 +4,7 @@ Welcome to the at-menu roadmap!
 
 ## General
 General improvements
-* Remove jQuery Dependancy
+* Remove jQuery dependancy
 * Multiple At Menu's on 1 page
 * Compatibility with inputs and contenteditable regions
 * Themes
