@@ -13,5 +13,7 @@ New events that I plan to add:
 
 ## Framework Roadmap
 Which frameworks I plan to make compatible: 
-* Svelte 
+* Svelte
+* React
+* Vue
 
