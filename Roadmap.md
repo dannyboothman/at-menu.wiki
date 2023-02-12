@@ -2,17 +2,17 @@
 
 Welcome to the at-menu roadmap!
 
-## General Roadmap
+## General
 * Remove jQuery Dependancy
 
-## Events Roadmap
+## Events
 New events that I plan to add: 
 * onOpen
 * onClose
 * onFilter
 
-## Framework Roadmap
-Which frameworks I plan to make compatible: 
+## Framework
+Frameworks I plan to make compatible: 
 * Svelte
 * React
 * Vue
