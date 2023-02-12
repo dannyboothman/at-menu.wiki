@@ -13,7 +13,6 @@ Welcome to the at-menu roadmap!
 
 ## Events
 New events that I plan to add: 
-* onFilter
 * destroy
 
 ## Framework
