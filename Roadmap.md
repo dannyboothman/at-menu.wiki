@@ -9,7 +9,7 @@ Welcome to the at-menu roadmap!
 New events that I plan to add: 
 * onOpen
 * onClose
-*onFilter
+* onFilter
 
 ## Framework Roadmap
 Which frameworks I plan to make compatible: 
