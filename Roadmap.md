@@ -12,6 +12,7 @@ General improvements
 ## Options
 Options that I plan to add:
 * Position of the menu (left, right, top left, bottom left, top right, bottom right)
+* Show count of items in the menu: "Displaying 5 items". When filtered "Displaying 3 of 5 items".
 
 ## Events
 Events that I plan to add: 
