@@ -8,6 +8,7 @@ General improvements
 * Compatibility with inputs and content-editable regions
 * Themes
 * Update the Homepage to show examples of how this would benefit the user
+* On page width change, check to see if the open menu needs its position moving
 
 ## Options
 Options that I plan to add:
