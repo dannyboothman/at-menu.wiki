@@ -4,7 +4,6 @@ Welcome to the @ Menu roadmap!
 
 ## General
 General improvements
-* Remove jQuery dependency
 * Multiple @ Menus on 1 page
 * Compatibility with inputs and content-editable regions
 * Themes
