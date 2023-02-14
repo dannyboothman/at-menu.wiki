@@ -9,6 +9,7 @@ General improvements
 * Themes
 * Update the Homepage to show examples of how this would benefit the user
 * On page width change, check to see if the open menu needs its position moving
+* Repo needs to be better structured with examples and assets
 
 ## Options
 Options that I plan to add:
