@@ -4,7 +4,6 @@ Welcome to the @ Menu roadmap!
 
 ## General
 General improvements
-* Multiple @ Menus on 1 page
 * Compatibility with inputs and content-editable regions
 * Themes
 * Update the Homepage to show examples of how this would benefit the user
